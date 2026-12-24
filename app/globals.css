@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* ---------------------------
+   Brand Variables
+---------------------------- */
+
+:root {
+  --background: #f5f7fa;
+  --foreground: #171717;
+
+  /* Avanya Brand Colors */
+  --primary: #F58220;   /* Orange */
+  --secondary: #2D3748; /* Professional Dark Gray */
+}
+
+/* Tailwind theme bridge (keep this) */
+@layer base {
+  :root {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-primary: var(--primary);
+    --color-secondary: var(--secondary);
+
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+  }
+}
+
+/* Dark mode disabled - Bright theme only */
+
+/* Base body styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(160deg, #f8fafc 0%, #f1f5f9 45%, #f8f9fb 100%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------------------------
+   Custom Utility Classes
+---------------------------- */
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--secondary);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+.border-primary {
+  border-color: var(--primary);
+}
+
